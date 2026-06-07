@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #1A2233;
+  background-color: #FFFFFF;
+  font-feature-settings: "palt";
+}
+
+/* Thin hairline divider, matching the business card's fine rule lines */
+.hairline {
+  border-color: #D8D8D8;
+}
+
+/* Section label - small tracked-out caption, like the card's English sub-text */
+.eyebrow {
+  letter-spacing: 0.25em;
+  font-size: 0.7rem;
+  color: #B58A2A;
+  font-weight: 600;
+}
+
+/* Gold emphasis used for key words, mirroring the card's "利益率" / "社長依存" treatment */
+.mark-gold {
+  color: #B58A2A;
+  font-weight: 700;
+}
+
+.mark-navy {
+  color: #001B5E;
+  font-weight: 700;
+}
+
+/* Smooth fade-up entrance */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.7s ease forwards;
+}
